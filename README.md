@@ -10,8 +10,7 @@ The project is built using Python and deployed as an interactive web application
 
 ## 🚀 Live Demo
 
-🔗 **Live Application:** Add your Streamlit deployment URL here.
-
+🔗 **Live Application:** https://student-academic-performance-hzimpnwnlqhm8b2bo43tbf.streamlit.app/
 ## 🛠️ Technologies Used
 
 - **Python** – Programming language
